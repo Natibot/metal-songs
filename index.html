@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Metal-låter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>PEAK MUSIC</h1>
+    <p>Jonathan sine favoritt metal-låter</p>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="filters-title" class="filters">
+      <h2 id="filters-title">Søk og sortering</h2>
+      <div class="controls">
+        <div class="control">
+          <label for="search">Søk (tittel/artist)</label>
+          <input id="search" name="search" type="search" placeholder="Skriv for eksempel 'Nothing More' eller 'Throne'">
+        </div>
+        <div class="control">
+          <label for="sort">Sorter</label>
+          <select id="sort" name="sort">
+            <option value="year-desc">Nyest år først</option>
+            <option value="year-asc">Eldst år først</option>
+            <option value="title-asc">Tittel A–Å</option>
+            <option value="artist-asc">Artist A–Å</option>
+          </select>
+        </div>
+        <button id="clear" type="button" class="secondary">Tøm søk</button>
+      </div>
+      <p id="count" aria-live="polite" class="muted"></p>
+    </section>
+
+    <section aria-labelledby="list-title">
+      <h2 id="list-title" class="sr-only">Resultat</h2>
+      <ul id="list" class="cardlist" role="list"></ul>
+    </section>
+  </main>
+
+  <footer class="container muted">
+    <small>Jonathan sin JSON oppgave som fortjener en 6-er fordi Stine er så snill og vil gi en</small>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

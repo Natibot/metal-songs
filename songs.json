@@ -1,0 +1,22 @@
+[
+  { "id": 1,  "title": "Jenny",                   "artist": "Nothing More",           "year": 2015, "cover": "img/artists/nothing-more.jpg" },
+  { "id": 2,  "title": "Spirits",                 "artist": "Nothing More",           "year": 2022, "cover": "img/artists/nothing-more.jpg" },
+  { "id": 3,  "title": "Throne",                  "artist": "Bring Me the Horizon",   "year": 2015, "cover": "img/artists/bring-me-the-horizon.jpg" },
+  { "id": 4,  "title": "The End",                 "artist": "Zero 9:36",              "year": 2021, "cover": "img/artists/zero-9-36.jpg" },
+  { "id": 5,  "title": "Friendly Fire",           "artist": "Nothing More",           "year": 2014, "cover": "img/artists/nothing-more.jpg" },
+  { "id": 6,  "title": "Love Falls",              "artist": "Hellyeah",               "year": 2016, "cover": "img/artists/hellyeah.jpg" },
+  { "id": 7,  "title": "Hush",                    "artist": "Hellyeah",               "year": 2015, "cover": "img/artists/hellyeah.jpg" },
+  { "id": 8,  "title": "Angel Song",              "artist": "Nothing More",           "year": 2024, "cover": "img/artists/nothing-more.jpg" },
+  { "id": 9,  "title": "Hurricane",               "artist": "I Prevail",              "year": 2019, "cover": "img/artists/i-prevail.jpg" },
+  { "id": 10, "title": "Watch the World Burn",    "artist": "Falling in Reverse",     "year": 2024, "cover": "img/artists/falling-in-reverse.jpg" },
+  { "id": 11, "title": "The Void Stares Back",    "artist": "Wargasm",                "year": 2024, "cover": "img/artists/wargasm.jpg" },
+  { "id": 12, "title": "Where Did It Go?",        "artist": "Asking Alexandria",      "year": 2017, "cover": "img/artists/asking-alexandria.jpg" },
+  { "id": 13, "title": "Animal I Have Become",    "artist": "Three Days Grace",       "year": 2006, "cover": "img/artists/three-days-grace.jpg" },
+  { "id": 14, "title": "Bow Down",                "artist": "I Prevail",              "year": 2019, "cover": "img/artists/i-prevail.jpg" },
+  { "id": 15, "title": "Holy Roller",             "artist": "Spiritbox",              "year": 2020, "cover": "img/artists/spiritbox.jpg" },
+  { "id": 16, "title": "Voices",                  "artist": "Motionless in White",    "year": 2017, "cover": "img/artists/motionless-in-white.jpg" },
+  { "id": 17, "title": "Adrenaline",              "artist": "Zero 9:36",              "year": 2021, "cover": "img/artists/zero-9-36.jpg" },
+  { "id": 18, "title": "Nookie",                  "artist": "Limp Bizkit",            "year": 1999, "cover": "img/artists/limp-bizkit.jpg" },
+  { "id": 19, "title": "Can You Feel My Heart",   "artist": "Bring Me the Horizon",   "year": 2013, "cover": "img/artists/bring-me-the-horizon.jpg" },
+  { "id": 20, "title": "This Is the Time",        "artist": "Nothing More",           "year": 2013, "cover": "img/artists/nothing-more.jpg" }
+]
